@@ -1,2 +1,1 @@
-# SYBER-chat-guard
-SYBER Chat Guard - offline anti-delete &amp; ghost read Android app
+# SYBER Chat Guard\n100% offline anti-delete & ghost read Android app. Kotlin, Room DB, NotificationListenerService. No backend.\n
